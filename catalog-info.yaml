@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-pricing-manager
+  description: "Pricing tool: writes prices to a database and publishes them to the enterprise pricing API."
+  tags: [arad-app]
+  annotations:
+    github.com/project-slug: OtakuNawaz/demo-pricing-manager
+    arad.io/sponsor: user:default/vishal.agnihotri
+    arad.io/business-unit: Pricing
+    arad.io/audience-size: "15"
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/aneesh.jantikar
